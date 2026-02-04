@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
+import axios from 'axios';
 import './App.css';
 
 // Import all our page components
@@ -6,6 +7,7 @@ import Homepage from './Homepage';
 import ChatPage from './ChatPage';
 import UnknotterPage from './UnknotterPage';
 import SimulationPlayer from './SimulationPlayer';
+import UnplugEvent from './UnplugEvent';
 
 // Import BOTH music files
 import backgroundMusic from './assets/background_music.mp3';
@@ -81,6 +83,7 @@ function App() {
       case 'chat': return <ChatPage onNavigate={setCurrentPage} profile={profile} />;
       case 'unknotter': return <UnknotterPage onNavigate={setCurrentPage} />;
       case 'simulations': return <SimulationPlayer onBack={() => setCurrentPage('home')} />;
+      case 'unplug': return <UnplugEvent onNavigate={setCurrentPage} />;
       case 'home':
       default: return <Homepage onNavigate={setCurrentPage} />;
     }

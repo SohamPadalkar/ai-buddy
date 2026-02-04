@@ -47,6 +47,13 @@ const Homepage = ({ onNavigate }) => {
             <p className="card-desc">Embark on interactive mental adventures to build resilience.</p>
             <div className="card-icon">🚀</div>
           </div>
+
+          {/* Card 4 - Unplug Event */}
+          <div className="card" role="link" tabIndex={0} onClick={() => onNavigate('unplug')}>
+            <h2 className="card-title">UNPLUG Event</h2>
+            <p className="card-desc">Discover our premium lake-themed flagship event prototype.</p>
+            <div className="card-icon">🌊</div>
+          </div>
         </div>
       </div>
     </div>
